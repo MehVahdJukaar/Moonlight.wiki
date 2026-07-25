@@ -51,7 +51,7 @@ These are the ones that replace a whole other dependency, or that nothing else d
 | | |
 |---|---|
 | [Platform Helpers](Platform-Helpers) | Write once for both loaders. The Architectury slot |
-| [Configs](Configs) + [Config Screen](Config-Screen) | Config system and a full in game screen. No Cloth Config, no Configured |
+| [Configs](Configs) + [Config Screen](Config-Screen) | Fully featured config system and a full in game screen |
 | [Runtime Resource Packs](Runtime-Resource-Packs) | Generate textures, models, recipes and lang while the game loads |
 | [Texture Manipulation](Texture-Manipulation) | Palettes and respriting, in code |
 | [Block Set API](Block-Set-API) | Find every wood or leaves type installed and register a block per type |
