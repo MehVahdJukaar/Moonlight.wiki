@@ -48,7 +48,20 @@ Example: [ConfigBuilderHelper](https://github.com/MehVahdJukaar/Moonlight/blob/1
 
 ## Schema objects
 
-A plain codec gets a raw JSON editor on the screen. A `SchemaCodec` gets a generated form:
+A plain codec gets a raw JSON editor on the screen. A `SchemaCodec` gets a generated form.
+
+`SchemaCodec` lives in **codecui**, a separate lib, so you need it on the dev classpath:
+
+```kotlin
+// fabric
+modImplementation("net.mehvahdjukaar:codecui-fabric:$codecui_version")
+// neoforge
+modImplementation("net.mehvahdjukaar:codecui-neoforge:$codecui_version")
+```
+
+That line doesn't bundle anything into your jar, Moonlight already ships codecui to players with
+JiJ. `modRuntimeOnly` is enough if you never name a codecui class yourself. See
+[Getting Started](Getting-Started).
 
 ```java
 public static final SchemaCodec<MyObj> SCHEMA_CODEC = SchemaRecord.create(MyObj.class, i -> i.group(
