@@ -11,8 +11,10 @@ Add and remove trades from any villager, vanilla or modded, from a datapack. No 
 
 ### Getting Started
 
-The file goes in `data/[villager mod id]/moonlight/villager_trades/[profession].json`. For a vanilla
-farmer that's `data/minecraft/moonlight/villager_trades/farmer.json`.
+The file goes in `data/[villager mod id]/moonlight/villager_trade/[profession].json`. For a vanilla
+farmer that's `data/minecraft/moonlight/villager_trade/farmer.json`.
+
+On 1.20.4 and older the folder is `villager_trades` (plural).
 
 Here is the basic trade type:
 
